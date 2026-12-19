@@ -1,0 +1,507 @@
+{
+  "id": "2026-12-19",
+  "generated_at": "2026-12-19T10:08:34+09:00",
+  "edition": "weekly",
+  "freshness": {
+    "yahoo_fetched_at": "2026-12-19T01:08:34+00:00",
+    "yahoo_missing": 4,
+    "edinet_run_id": "edinet-live1000-fy2026-20260711",
+    "edinet_eps_agree": "87/127",
+    "price_max_date": "2026-12-18",
+    "price_failed": 20
+  },
+  "funnel": [
+    {
+      "stage": "ユニバース",
+      "count": 1000
+    },
+    {
+      "stage": "収集対象",
+      "count": 1000
+    },
+    {
+      "stage": "流動性フィルター",
+      "count": 333
+    },
+    {
+      "stage": "金融除外",
+      "count": 333
+    },
+    {
+      "stage": "株価あり(7日以内)",
+      "count": 329
+    },
+    {
+      "stage": "バリュー指標3つ以上",
+      "count": 325
+    },
+    {
+      "stage": "クオリティゲート(最終黒字・営業CF黒字)",
+      "count": 261
+    },
+    {
+      "stage": "モメンタムフィルター(下位20%除外)",
+      "count": 208
+    }
+  ],
+  "ranking": [
+    {
+      "value_class": "A",
+      "class_detail": "PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 1,
+      "symbol": "3877",
+      "name": "中越パルプ工業",
+      "sector": "パルプ・紙",
+      "close": 2024.0,
+      "mcap_oku": 255.0,
+      "composite": 93.3,
+      "per": 11.6,
+      "forecast_per": null,
+      "pbr": 0.41,
+      "dividend_yield_pct": 5.98,
+      "cfo_yield_pct": 27.5,
+      "momentum_pct": 4.2,
+      "held": false
+    },
+    {
+      "value_class": "S",
+      "class_detail": "予想PER10倍以下・PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 2,
+      "symbol": "5401",
+      "name": "日本製鉄",
+      "sector": "鉄鋼",
+      "close": 673.7,
+      "mcap_oku": 35209.0,
+      "composite": 91.7,
+      "per": 9.8,
+      "forecast_per": 1.2,
+      "pbr": 0.61,
+      "dividend_yield_pct": 3.6,
+      "cfo_yield_pct": 23.4,
+      "momentum_pct": 14.6,
+      "held": false
+    },
+    {
+      "value_class": "S",
+      "class_detail": "予想PER10倍以下・PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 3,
+      "symbol": "5411",
+      "name": "ＪＦＥホールディングス",
+      "sector": "鉄鋼",
+      "close": 1788.5,
+      "mcap_oku": 11377.0,
+      "composite": 91.3,
+      "per": 12.3,
+      "forecast_per": 5.6,
+      "pbr": 0.43,
+      "dividend_yield_pct": 4.49,
+      "cfo_yield_pct": 26.6,
+      "momentum_pct": -4.8,
+      "held": false
+    },
+    {
+      "value_class": "S",
+      "class_detail": "予想PER10倍以下・PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 4,
+      "symbol": "5406",
+      "name": "神戸製鋼所",
+      "sector": "鉄鋼",
+      "close": 1913.0,
+      "mcap_oku": 7616.0,
+      "composite": 90.5,
+      "per": 10.3,
+      "forecast_per": 6.9,
+      "pbr": 0.58,
+      "dividend_yield_pct": 4.22,
+      "cfo_yield_pct": 17.5,
+      "momentum_pct": 3.2,
+      "held": false
+    },
+    {
+      "value_class": "A",
+      "class_detail": "PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 5,
+      "symbol": "4005",
+      "name": "住友化学",
+      "sector": "化学",
+      "close": 467.6,
+      "mcap_oku": 7774.0,
+      "composite": 89.5,
+      "per": 7.4,
+      "forecast_per": 12.0,
+      "pbr": 0.67,
+      "dividend_yield_pct": 3.87,
+      "cfo_yield_pct": 31.3,
+      "momentum_pct": 7.8,
+      "held": false
+    },
+    {
+      "value_class": "S",
+      "class_detail": "予想PER10倍以下・PBR0.8倍以下・営業CF利回り12%以上",
+      "rank": 6,
+      "symbol": "5233",
+      "name": "太平洋セメント",
+      "sector": "ガラス・土石製品",
+      "close": 3851.0,
+      "mcap_oku": 4207.0,
+      "composite": 87.1,
+      "per": 11.2,
+      "forecast_per": 6.6,
+      "pbr": 0.59,
+      "dividend_yield_pct": 3.15,
+      "cfo_yield_pct": 27.2,
+      "momentum_pct": 5.6,
+      "held": false
+    },
+    {
+      "value_class": "C",
+      "class_detail": "営業CF利回り12%以上",
+      "rank": 7,
+      "symbol": "5020",
+      "name": "ＥＮＥＯＳホールディングス",
+      "sector": "石油・石炭製品",
+      "close": 1174.5,
+      "mcap_oku": 30669.0,
+      "composite": 85.9,
+      "per": 4.5,
+      "forecast_per": 11.8,
+      "pbr": 0.82,
+      "dividend_yield_pct": 3.31,
+      "cfo_yield_pct": 20.0,
+      "momentum_pct": 17.4,
+      "held": false
+    },
+    {
+      "value_class": "A",
+      "class_detail": "予想PER10倍以下・PBR0.8倍以下・営業CF利回り12%以上",
+      "rank": 8,
+      "symbol": "3941",
+      "name": "レンゴー",
+      "sector": "パルプ・紙",
+      "close": 1509.5,
+      "mcap_oku": 3547.0,
+      "composite": 84.6,
+      "per": 12.1,
+      "forecast_per": 9.6,
+      "pbr": 0.71,
+      "dividend_yield_pct": 3.3,
+      "cfo_yield_pct": 26.8,
+      "momentum_pct": 42.0,
+      "held": false
+    },
+    {
+      "value_class": "S",
+      "class_detail": "予想PER10倍以下・PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 9,
+      "symbol": "4208",
+      "name": "ＵＢＥ",
+      "sector": "化学",
+      "close": 3379.0,
+      "mcap_oku": 3284.0,
+      "composite": 84.2,
+      "per": 13.9,
+      "forecast_per": 9.8,
+      "pbr": 0.74,
+      "dividend_yield_pct": 4.78,
+      "cfo_yield_pct": 14.6,
+      "momentum_pct": 34.0,
+      "held": false
+    },
+    {
+      "value_class": "A",
+      "class_detail": "PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 10,
+      "symbol": "3861",
+      "name": "王子ホールディングス",
+      "sector": "パルプ・紙",
+      "close": 845.3,
+      "mcap_oku": 7185.0,
+      "composite": 84.0,
+      "per": 13.4,
+      "forecast_per": 11.1,
+      "pbr": 0.66,
+      "dividend_yield_pct": 4.29,
+      "cfo_yield_pct": 14.4,
+      "momentum_pct": 7.0,
+      "held": false
+    },
+    {
+      "value_class": "B",
+      "class_detail": "予想PER10倍以下・配当利回り3.5%以上",
+      "rank": 11,
+      "symbol": "4540",
+      "name": "ツムラ",
+      "sector": "医薬品",
+      "close": 3977.0,
+      "mcap_oku": 2965.0,
+      "composite": 82.9,
+      "per": 9.3,
+      "forecast_per": 9.5,
+      "pbr": 0.87,
+      "dividend_yield_pct": 3.96,
+      "cfo_yield_pct": 10.9,
+      "momentum_pct": 8.4,
+      "held": false
+    },
+    {
+      "value_class": "C",
+      "class_detail": "PBR0.8倍以下",
+      "rank": 12,
+      "symbol": "5711",
+      "name": "三菱マテリアル",
+      "sector": "非鉄金属",
+      "close": 3776.0,
+      "mcap_oku": 4934.0,
+      "composite": 82.7,
+      "per": 3.2,
+      "forecast_per": 11.2,
+      "pbr": 0.59,
+      "dividend_yield_pct": 3.09,
+      "cfo_yield_pct": 11.4,
+      "momentum_pct": 25.5,
+      "held": false
+    },
+    {
+      "value_class": "B",
+      "class_detail": "配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 13,
+      "symbol": "1808",
+      "name": "長谷工コーポレーション",
+      "sector": "建設業",
+      "close": 2496.5,
+      "mcap_oku": 6613.0,
+      "composite": 82.6,
+      "per": 10.1,
+      "forecast_per": 11.7,
+      "pbr": 1.13,
+      "dividend_yield_pct": 4.0,
+      "cfo_yield_pct": 18.3,
+      "momentum_pct": -7.1,
+      "held": false
+    },
+    {
+      "value_class": "B",
+      "class_detail": "配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 14,
+      "symbol": "1820",
+      "name": "西松建設",
+      "sector": "建設業",
+      "close": 5879.0,
+      "mcap_oku": 2321.0,
+      "composite": 82.1,
+      "per": 8.1,
+      "forecast_per": 13.4,
+      "pbr": 1.17,
+      "dividend_yield_pct": 4.12,
+      "cfo_yield_pct": 18.1,
+      "momentum_pct": 4.4,
+      "held": false
+    },
+    {
+      "value_class": "A",
+      "class_detail": "PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 15,
+      "symbol": "5201",
+      "name": "ＡＧＣ",
+      "sector": "ガラス・土石製品",
+      "close": 4932.0,
+      "mcap_oku": 10475.0,
+      "composite": 81.2,
+      "per": 16.6,
+      "forecast_per": 11.9,
+      "pbr": 0.71,
+      "dividend_yield_pct": 4.26,
+      "cfo_yield_pct": 24.8,
+      "momentum_pct": -5.0,
+      "held": false
+    },
+    {
+      "value_class": "B",
+      "class_detail": "配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 16,
+      "symbol": "6923",
+      "name": "スタンレー電気",
+      "sector": "電気機器",
+      "close": 3123.0,
+      "mcap_oku": 3843.0,
+      "composite": 81.1,
+      "per": 12.9,
+      "forecast_per": 12.3,
+      "pbr": 0.83,
+      "dividend_yield_pct": 3.59,
+      "cfo_yield_pct": 20.7,
+      "momentum_pct": 9.1,
+      "held": false
+    },
+    {
+      "value_class": "B",
+      "class_detail": "配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 17,
+      "symbol": "6902",
+      "name": "デンソー",
+      "sector": "輸送用機器",
+      "close": 1947.0,
+      "mcap_oku": 48400.0,
+      "composite": 81.1,
+      "per": 12.2,
+      "forecast_per": 10.1,
+      "pbr": 0.95,
+      "dividend_yield_pct": 3.82,
+      "cfo_yield_pct": 13.5,
+      "momentum_pct": -3.1,
+      "held": false
+    },
+    {
+      "value_class": "A",
+      "class_detail": "PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 18,
+      "symbol": "6472",
+      "name": "ＮＴＮ",
+      "sector": "機械",
+      "close": 350.2,
+      "mcap_oku": 2082.0,
+      "composite": 81.0,
+      "per": 13.7,
+      "forecast_per": 14.8,
+      "pbr": 0.7,
+      "dividend_yield_pct": 3.75,
+      "cfo_yield_pct": 33.7,
+      "momentum_pct": -8.3,
+      "held": false
+    },
+    {
+      "value_class": "C",
+      "class_detail": "PBR0.8倍以下",
+      "rank": 19,
+      "symbol": "5713",
+      "name": "住友金属鉱山",
+      "sector": "非鉄金属",
+      "close": 6158.0,
+      "mcap_oku": 16255.0,
+      "composite": 78.7,
+      "per": 7.9,
+      "forecast_per": 15.1,
+      "pbr": 0.77,
+      "dividend_yield_pct": 3.36,
+      "cfo_yield_pct": 11.6,
+      "momentum_pct": 23.4,
+      "held": false
+    },
+    {
+      "value_class": "B",
+      "class_detail": "配当利回り3.5%以上・営業CF利回り12%以上",
+      "rank": 20,
+      "symbol": "5076",
+      "name": "インフロニア・ホールディングス",
+      "sector": "建設業",
+      "close": 2321.5,
+      "mcap_oku": 7314.0,
+      "composite": 78.5,
+      "per": 5.7,
+      "forecast_per": 24.7,
+      "pbr": 0.91,
+      "dividend_yield_pct": 6.72,
+      "cfo_yield_pct": 16.5,
+      "momentum_pct": 20.2,
+      "held": false
+    }
+  ],
+  "portfolio": {
+    "as_of": null,
+    "cash_budget_jpy": 400000,
+    "positions": [],
+    "total_value": 0.0,
+    "total_pnl": 0.0
+  },
+  "suggestions": {
+    "sells": [],
+    "buys": [
+      {
+        "symbol": "5401",
+        "name": "日本製鉄",
+        "close": 673.7,
+        "value_class": "S",
+        "class_detail": "予想PER10倍以下・PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+        "shares": 100,
+        "amount": 67370.0
+      },
+      {
+        "symbol": "5411",
+        "name": "ＪＦＥホールディングス",
+        "close": 1788.5,
+        "value_class": "S",
+        "class_detail": "予想PER10倍以下・PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+        "shares": 100,
+        "amount": 178850.0
+      },
+      {
+        "symbol": "5406",
+        "name": "神戸製鋼所",
+        "close": 1913.0,
+        "value_class": "S",
+        "class_detail": "予想PER10倍以下・PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+        "shares": 100,
+        "amount": 191300.0
+      },
+      {
+        "symbol": "5233",
+        "name": "太平洋セメント",
+        "close": 3851.0,
+        "value_class": "S",
+        "class_detail": "予想PER10倍以下・PBR0.8倍以下・営業CF利回り12%以上",
+        "shares": 100,
+        "amount": 385100.0
+      },
+      {
+        "symbol": "4208",
+        "name": "ＵＢＥ",
+        "close": 3379.0,
+        "value_class": "S",
+        "class_detail": "予想PER10倍以下・PBR0.8倍以下・配当利回り3.5%以上・営業CF利回り12%以上",
+        "shares": 100,
+        "amount": 337900.0
+      }
+    ],
+    "note": "買い候補は絶対判定S(非常に割安)のみ・100株単位の概算。買いは義務ではない — 候補ゼロの号は現金温存が判断。発注したら data/portfolio.json を更新すること。"
+  },
+  "in_out": {
+    "prev_id": "2026-12-12",
+    "in": [
+      {
+        "symbol": "1808",
+        "name": "長谷工コーポレーション"
+      },
+      {
+        "symbol": "6902",
+        "name": "デンソー"
+      },
+      {
+        "symbol": "5713",
+        "name": "住友金属鉱山"
+      },
+      {
+        "symbol": "5076",
+        "name": "インフロニア・ホールディングス"
+      }
+    ],
+    "out": [
+      {
+        "symbol": "4516",
+        "name": "日本新薬"
+      },
+      {
+        "symbol": "4043",
+        "name": "トクヤマ"
+      },
+      {
+        "symbol": "5110",
+        "name": "住友ゴム工業"
+      },
+      {
+        "symbol": "5232",
+        "name": "住友大阪セメント"
+      }
+    ]
+  },
+  "disclaimer": "本レポートは個人の学習・記録目的で自動生成されたものであり、投資勧誘・投資助言ではありません。投資判断は自己責任で行ってください。"
+}
